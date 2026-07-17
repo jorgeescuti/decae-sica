@@ -1,0 +1,621 @@
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(5,10,25,0.82),
+        rgba(5,10,25,0.82)
+    ),
+    url("assets/fondo-espacio.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    font-family:Arial, sans-serif;
+
+}
+.contenedor{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.header h1{
+
+    font-size:54px;
+
+    color:#4cc9ff;
+
+    margin-bottom:5px;
+
+    letter-spacing:3px;
+
+}
+
+.header h2{
+
+    color:#89f0ff;
+
+    margin-top:25px;
+
+}
+
+.header p{
+
+    color:#9fb7c8;
+
+}
+
+.panel{
+
+    background:rgba(18,35,52,0.85);
+
+    backdrop-filter:blur(8px);
+
+    padding:25px;
+
+    border-radius:12px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+
+}
+
+.panel div{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+label{
+
+    margin-bottom:8px;
+
+    color:#8dd7ff;
+
+}
+
+select{
+
+    padding:12px;
+
+    background:#0d1824;
+
+    color:white;
+
+    border:1px solid #36536b;
+
+    border-radius:6px;
+
+}
+
+button{
+
+    grid-column:span 2;
+
+    padding:15px;
+
+    font-size:18px;
+
+    border:none;
+
+    background:#2ea2f5;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1887d9;
+
+}
+
+.resultado{
+
+    margin-top:10px;
+
+    background:rgba(18,35,52,0.65);
+
+    backdrop-filter:blur(6px);
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+.resultado h3{
+
+    color:#56d8ff;
+
+}
+
+hr{
+
+    border:1px solid #29485f;
+}
+progress{
+
+width:100%;
+
+height:20px;
+
+margin-bottom:15px;
+
+}
+
+/* =========================
+   NUEVO DISEÑO DECAE-SICA
+========================= */
+
+
+.logo-decae{
+
+    text-align:center;
+    margin-bottom:10px;
+
+}
+
+
+.logo-decae img{
+
+    width:280px;
+
+    max-width:90%;
+
+    border-radius:12px;
+
+    display:block;
+
+    margin:auto;
+
+}
+
+
+
+.sica{
+
+    font-size:32px;
+    margin-bottom:5px;
+
+}
+
+
+.subtitulo{
+
+    opacity:0.7;
+    font-size:14px;
+
+}
+
+
+
+/* SELECTOR PRINCIPAL */
+
+.selector{
+
+    text-align:center;
+    margin-top:30px;
+    padding:25px;
+
+}
+
+
+.opciones{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:25px 0;
+
+}
+
+
+
+.tarjeta-selector{
+
+background:rgba(255,255,255,0.92);
+
+backdrop-filter:blur(5px);
+
+}
+
+
+
+.tarjeta-selector h4{
+
+    color:#122334;
+
+}
+
+
+
+.tarjeta-selector select{
+
+    width:100%;
+    padding:12px;
+    color:white;
+    font-size:16px;
+
+}
+
+
+
+.boton-analizar{
+
+    padding:15px 40px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+/* Barras de compatibilidad */
+
+.barra-item{
+
+margin-bottom:12px;
+
+}
+
+
+.barra{
+
+width:85%;
+
+height:16px;
+
+margin:auto;
+
+}
+
+
+
+.barra div{
+
+height:100%;
+
+width:0%;
+
+transition:0.5s;
+
+background:#4caf50;
+
+}
+
+/* ===============================
+   PANEL DE COMPATIBILIDAD
+================================ */
+
+
+.resultado{
+
+padding:25px;
+
+}
+
+
+
+#icb{
+
+font-size:28px;
+
+font-weight:bold;
+
+text-align:center;
+
+}
+
+
+
+#ipa{
+
+font-size:20px;
+
+text-align:center;
+
+}
+
+
+
+#barras{
+
+margin-top:25px;
+
+}
+
+
+
+.barra-item{
+
+margin-bottom:20px;
+
+}
+
+
+
+.barra{
+
+width:100%;
+
+height:22px;
+
+background:#e5e5e5;
+
+border-radius:12px;
+
+overflow:hidden;
+
+}
+
+
+
+.barra div{
+
+height:100%;
+
+width:0%;
+
+transition:width 0.8s ease;
+
+background:#4caf50;
+
+}
+
+
+
+.barra-item span{
+
+font-size:14px;
+
+font-weight:bold;
+
+}
+
+/* =========================
+   AJUSTE DE TEXTOS PARA FONDO OSCURO
+========================= */
+
+
+/* Texto general */
+
+body{
+
+    color:white;
+
+}
+
+
+/* Títulos y textos principales */
+
+h1,
+h2,
+h3,
+h4,
+p,
+label,
+span{
+
+    color:white;
+
+}
+
+
+/* Textos secundarios */
+
+.subtitulo{
+
+    color:#b8d7e8;
+
+}
+
+
+/* Selectores */
+
+select{
+
+    color:white;
+
+    background:#0d1824;
+
+}
+
+
+/* Opciones dentro del selector */
+
+option{
+
+    background:#0d1824;
+
+    color:white;
+
+}
+
+
+/* Fichas científicas */
+
+.ficha,
+.resultado,
+.panel,
+.selector{
+
+    color:white;
+
+}
+
+
+/* Resultado científico */
+
+#icb{
+
+    color:#89f0ff;
+
+}
+
+
+#ipa{
+
+    color:#ffffff;
+
+}
+
+
+#limitante{
+
+    color:#ffd166;
+
+}
+
+
+/* Texto de informe */
+
+#informe{
+
+    color:white;
+
+    line-height:1.6;
+
+}
+
+
+/* Texto de botones */
+
+button{
+
+    color:white;
+
+}
+
+footer{
+
+    margin-top:40px;
+
+    padding:25px 40px;
+
+    text-align:left;
+
+    background:rgba(18,35,52,0.55);
+
+    border-radius:12px;
+
+    line-height:1.6;
+
+}
+
+/* ===============================
+   AJUSTE FINAL PANEL RESULTADO
+=============================== */
+
+
+.resultado{
+
+    margin-top:25px !important;
+
+    background:rgba(18,35,52,0.45) !important;
+
+    backdrop-filter:blur(8px);
+
+    padding:15px !important;
+
+    border-radius:12px;
+
+}
+
+
+
+#barras{
+
+    width:80%;
+
+    margin:20px auto;
+
+}
+
+
+
+.barra-item{
+
+    margin-bottom:10px !important;
+
+}
+
+
+
+.barra{
+
+    width:100% !important;
+
+    height:14px !important;
+
+    background:rgba(255,255,255,0.15);
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+
+
+.barra div{
+
+    height:100%;
+
+    transition:width 0.8s ease;
+
+    background:#4cc9ff;
+
+}
+
+footer{
+
+    width:85%;
+
+    margin:40px auto;
+
+    padding:25px;
+
+    background:rgba(18,35,52,0.55);
+
+    border-radius:12px;
+
+    line-height:1.6;
+
+}
