@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>DECAE - SICA</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <header>
+
+    <div class="logo-decae">
+
+        <!-- Espacio reservado para logo DECAE -->
+        <img src="assets/logo-decae.jpg" alt="DECAE">
+
+    </div>
+
+
+    <h2 class="sica">
+        SICA 🧮
+    </h2>
+
+    <p>
+    Sistema Inteligente de Compatibilidad Astrobiológica
+    </p>
+
+    <p class="subtitulo">
+    Departamento de Evaluación y Colonización de Ambientes Extraterrestres
+    </p>
+
+    </header>
+
+    <section class="selector">
+
+    <h3>
+    Seleccionar escenario astrobiológico
+    </h3>
+
+
+    <div class="opciones">
+
+
+    <div class="tarjeta-selector">
+
+    <h4>🦠 Organismo</h4>
+
+    <select id="extremophile"></select>
+
+    </div>
+
+
+
+    <div class="tarjeta-selector">
+
+    <h4>🪐 Planeta o luna</h4>
+
+    <select id="planet"></select>
+
+    </div>
+
+
+    </div>
+
+
+
+    <button onclick="analizar()" class="boton-analizar">
+
+    ANALIZAR COMPATIBILIDAD
+
+    </button>
+
+
+    </section>
+
+    <section class="principal">
+
+        <div class="ficha">
+
+            <h3>Ficha científica</h3>
+
+            <p id="nombre"></p>
+
+            <p id="tipo"></p>
+
+            <p id="habitat"></p>
+
+            <p id="uso"></p>
+
+            <div class="botones">
+
+                <button id="btnDSMZ">DSMZ</button>
+
+                <button id="btnNCBI">NCBI</button>
+
+                <button id="btnBacDive">BacDive</button>
+                
+                <button id="btnInfo">Información</button>
+                
+                <button id="btnNASA">NASA</button>
+
+            </div>
+
+        </div>
+
+        <div class="resultado">
+
+            <h3>Resultado</h3>
+
+            <p id="icb"></p>
+
+            <p id="ipa"></p>
+
+            <p id="limitante"></p>
+
+            <hr>
+
+       <div id="barras">
+
+
+        <div class="barra-item">
+
+        <p>🌡 Temperatura</p>
+
+        <div class="barra">
+        <div id="barraTemp"></div>
+        </div>
+
+        <span id="valorTemp">0%</span>
+
+        </div>
+
+
+
+        <div class="barra-item">
+
+        <p>☢ Radiación</p>
+
+        <div class="barra">
+        <div id="barraRad"></div>
+        </div>
+
+        <span id="valorRad">0%</span>
+
+        </div>
+
+
+
+        <div class="barra-item">
+
+        <p>⚖ Presión</p>
+
+        <div class="barra">
+        <div id="barraPres"></div>
+        </div>
+
+        <span id="valorPres">0%</span>
+
+        </div>
+
+
+
+        <div class="barra-item">
+
+        <p>💧 Agua disponible</p>
+
+        <div class="barra">
+        <div id="barraAgua"></div>
+        </div>
+
+        <span id="valorAgua">0%</span>
+
+        </div>
+
+
+        </div>
+
+        </div>
+
+            <hr>
+
+            <p id="informe"></p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <hr>
+
+        <h3>Indicadores</h3>
+
+        <p><b>ICB</b> (Índice de Compatibilidad Biológica): estima el grado de compatibilidad entre un organismo y un ambiente planetario utilizando variables físicas relevantes.</p>
+
+        <p><b>IPA</b> (Índice de Potencial Adaptativo): estima el potencial de adaptación evolutiva cuando existen múltiples variables ambientales compatibles.</p>
+
+    </footer>
+
+</div>
+
+<script src="data/extremophiles.js"></script>
+<script src="data/planets.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
